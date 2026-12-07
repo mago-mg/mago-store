@@ -1,99 +1,187 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MAGO STORE</title>
+
 <style>
-* { box-sizing: border-box; }
-body {
+* {
     margin: 0;
-    background: #08000e;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #08000f;
     color: white;
     font-family: Arial, sans-serif;
 }
+
 header {
-    padding: 25px;
     text-align: center;
+    padding: 35px 15px;
     background: #160020;
     border-bottom: 2px solid #a000ff;
 }
-h1 {
+
+header h1 {
+    font-size: 42px;
     color: #b44aff;
-    font-size: 38px;
-    text-shadow: 0 0 15px #9000ff;
+    text-shadow: 0 0 20px #9000ff;
 }
+
+header p {
+    margin-top: 10px;
+    color: #cda5e8;
+}
+
 .hero {
     text-align: center;
-    padding: 65px 20px;
+    padding: 65px 15px 35px;
 }
-.hero h2 { font-size: 32px; }
-.hero p { color: #c7a5dc; }
+
+.hero h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #bca5c9;
+}
+
 .produtos {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 20px;
-    padding: 30px;
+    gap: 25px;
+    padding: 30px 15px 60px;
 }
+
 .card {
+    width: 280px;
+    padding: 30px 20px;
     background: #190b24;
-    border: 1px solid #8b00d9;
-    border-radius: 14px;
-    padding: 25px;
-    width: 260px;
+    border: 1px solid #9200e8;
+    border-radius: 15px;
     text-align: center;
-    box-shadow: 0 0 15px #45006a;
+    box-shadow: 0 0 18px #45006a;
+    transition: 0.3s;
 }
-.preco {
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 28px #a000ff;
+}
+
+.card h2 {
     color: #c45aff;
-    font-size: 24px;
-    font-weight: bold;
+    margin-bottom: 15px;
 }
-footer {
+
+.card p {
+    color: #cbb8d6;
+    margin: 12px 0;
+}
+
+.preco {
+    font-size: 27px;
+    color: white !important;
+    font-weight: bold;
+    margin: 22px 0 !important;
+}
+
+.botao {
+    display: inline-block;
+    padding: 13px 22px;
+    background: #8500df;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: #ae35ff;
+    box-shadow: 0 0 15px #a000ff;
+}
+
+.discord {
     text-align: center;
-    padding: 30px;
-    color: #aaa;
+    padding: 45px 15px;
+    background: #160020;
+}
+
+.discord h2 {
+    margin-bottom: 20px;
+    color: #c45aff;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    color: #888;
+    font-size: 13px;
 }
 </style>
 </head>
+
 <body>
 
 <header>
-<h1>🟣 MAGO STORE</h1>
-<p>SUA LOJA DIGITAL</p>
+    <h1>🟣 MAGO STORE</h1>
+    <p>SUA LOJA DIGITAL</p>
 </header>
 
 <section class="hero">
-<h2>Bem-vindo à MAGO STORE!</h2>
-<p>Qualidade, confiança e atendimento.</p>
+    <h2>Bem-vindo à MAGO STORE!</h2>
+    <p>Confira nossos produtos digitais.</p>
 </section>
 
 <section class="produtos">
 
-<div class="card">
-<h2>Produto 01</h2>
-<p>Descrição do produto.</p>
-<p class="preco">R$ --,--</p>
-</div>
+    <div class="card">
+        <h2>🟢 MENU GRÁTIS</h2>
+        <p>Acesso gratuito.</p>
+        <p class="preco">R$ 0,00</p>
+        <a class="botao" href="https://discord.gg/Nzmm6CA94">
+            ACESSAR
+        </a>
+    </div>
 
-<div class="card">
-<h2>Produto 02</h2>
-<p>Descrição do produto.</p>
-<p class="preco">R$ --,--</p>
-</div>
+    <div class="card">
+        <h2>💎 MENU VIP</h2>
+        <p>Plano digital VIP.</p>
+        <p class="preco">R$ 15,00</p>
+        <a class="botao" href="https://discord.gg/Nzmm6CA94">
+            SAIBA MAIS
+        </a>
+    </div>
 
-<div class="card">
-<h2>Produto 03</h2>
-<p>Descrição do produto.</p>
-<p class="preco">R$ --,--</p>
-</div>
+    <div class="card">
+        <h2>👑 MENU PRO</h2>
+        <p>Plano digital PRO.</p>
+        <p class="preco">R$ 20,00</p>
+        <a class="botao" href="https://discord.gg/Nzmm6CA94">
+            SAIBA MAIS
+        </a>
+    </div>
 
 </section>
 
+<section class="discord">
+    <h2>💬 ENTRE NA NOSSA COMUNIDADE</h2>
+    <a class="botao"
+       href="https://discord.gg/Nzmm6CA94"
+       target="_blank">
+       ENTRAR NO DISCORD
+    </a>
+</section>
+
 <footer>
-<p>© 2026 MAGO STORE</p>
-<p>Todos os direitos reservados.</p>
+    © 2026 MAGO STORE - Todos os direitos reservados.
 </footer>
 
 </body>
