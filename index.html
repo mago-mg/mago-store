@@ -5,43 +5,96 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MAGO STORE</title>
 <style>
+* { box-sizing: border-box; }
 body {
     margin: 0;
-    background: #09000f;
+    background: #08000e;
     color: white;
-    font-family: Arial;
-    text-align: center;
+    font-family: Arial, sans-serif;
 }
 header {
-    background: #19002b;
-    padding: 30px;
-    border-bottom: 2px solid #9b00ff;
+    padding: 25px;
+    text-align: center;
+    background: #160020;
+    border-bottom: 2px solid #a000ff;
 }
 h1 {
-    color: #a020f0;
-    font-size: 40px;
+    color: #b44aff;
+    font-size: 38px;
+    text-shadow: 0 0 15px #9000ff;
 }
-main {
-    padding: 60px 20px;
+.hero {
+    text-align: center;
+    padding: 65px 20px;
 }
-button {
-    background: #8000ff;
-    color: white;
-    border: none;
-    padding: 15px 30px;
-    border-radius: 8px;
-    font-size: 17px;
+.hero h2 { font-size: 32px; }
+.hero p { color: #c7a5dc; }
+.produtos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 30px;
+}
+.card {
+    background: #190b24;
+    border: 1px solid #8b00d9;
+    border-radius: 14px;
+    padding: 25px;
+    width: 260px;
+    text-align: center;
+    box-shadow: 0 0 15px #45006a;
+}
+.preco {
+    color: #c45aff;
+    font-size: 24px;
+    font-weight: bold;
+}
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #aaa;
 }
 </style>
 </head>
 <body>
+
 <header>
-    <h1> MAGO STORE </h1>
-    <p>Sua loja digital</p>
+<h1>🟣 MAGO STORE</h1>
+<p>SUA LOJA DIGITAL</p>
 </header>
-<main>
-    <h2>Bem-vindo à MAGO STORE!</h2>
-    <p>Confira nossos produtos.</p>
-</main>
+
+<section class="hero">
+<h2>Bem-vindo à MAGO STORE!</h2>
+<p>Qualidade, confiança e atendimento.</p>
+</section>
+
+<section class="produtos">
+
+<div class="card">
+<h2>Produto 01</h2>
+<p>Descrição do produto.</p>
+<p class="preco">R$ --,--</p>
+</div>
+
+<div class="card">
+<h2>Produto 02</h2>
+<p>Descrição do produto.</p>
+<p class="preco">R$ --,--</p>
+</div>
+
+<div class="card">
+<h2>Produto 03</h2>
+<p>Descrição do produto.</p>
+<p class="preco">R$ --,--</p>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 MAGO STORE</p>
+<p>Todos os direitos reservados.</p>
+</footer>
+
 </body>
 </html>
